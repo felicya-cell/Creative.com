@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creative.com — Sistem Pembuatan AI</title>
+    <meta
+      name="description"
+      content="Creative.com menggabungkan pembuatan gambar, video, alur kerja, dan templat yang bisa dijual dalam satu platform AI."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#utama">Lewati ke konten</a>
+
+    <header class="header" data-elevate>
+      <div class="container header__inner">
+        <a class="brand" href="#home" aria-label="Creative.com">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+              <path
+                d="M12 2.5c4.8 0 8.7 3.9 8.7 8.7S16.8 19.9 12 19.9c-4.8 0-8.7-3.9-8.7-8.7"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+              <path
+                d="M8.2 10.9c1.2-2.2 3.1-3.3 5.8-3.3 2.6 0 4.6 1.1 6 3.4"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                opacity=".9"
+              />
+              <path
+                d="M6.2 15.3c1.7 1.6 3.7 2.4 5.9 2.4 2.2 0 4.2-.8 5.9-2.4"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                opacity=".85"
+              />
+            </svg>
+          </span>
+          <span class="brand__text">Creative<span>.com</span></span>
+        </a>
+
+        <nav class="nav" aria-label="Navigasi utama">
+          <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+            <span class="sr-only">Buka menu</span>
+            <span class="nav__burger" aria-hidden="true"></span>
+          </button>
+
+          <div class="nav__menu" id="navMenu">
+            <a class="nav__link" href="#fitur">Fitur</a>
+            <a class="nav__link" href="#produk">Produk</a>
+            <a class="nav__link" href="#harga">Harga</a>
+            <a class="nav__link" href="#dukungan">Dukungan</a>
+          </div>
+        </nav>
+
+        <div class="header__cta">
+          <a class="btn btn--ghost" href="#masuk">Masuk</a>
+          <a class="btn btn--primary" href="#mulai">Mendaftar</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="utama">
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow">Sistem pembuatan AI</p>
+            <h1>
+              Buat gambar, video, alur kerja, dan templat yang dapat dijual
+              <span class="accent">dalam satu platform</span>.
+            </h1>
+            <p class="lead">
+              Creative.com mengemas pembuatan AI harian dengan workflow yang terstruktur,
+              monetisasi kreator, dan sistem kredit yang mudah dipahami.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary btn--lg" href="#mulai">Mulai membuat</a>
+              <a class="btn btn--ghost btn--lg" href="#fitur">Jelajahi fitur</a>
+            </div>
+
+            <div class="stats" aria-label="Ringkasan biaya dan benefit">
+              <div class="stat">
+                <div class="stat__label">Biaya gambar</div>
+                <div class="stat__value">0,25 <span>kredit</span></div>
+              </div>
+              <div class="stat">
+                <div class="stat__label">Biaya video</div>
+                <div class="stat__value">3 <span>kredit</span></div>
+              </div>
+              <div class="stat">
+                <div class="stat__label">Uji coba VIP</div>
+                <div class="stat__value">7 <span>hari</span></div>
+              </div>
+              <div class="stat">
+                <div class="stat__label">Pendapatan toko</div>
+                <div class="stat__value">100% <span>kredit</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__panel">
+            <div class="panel">
+              <div class="panel__top">
+                <div class="pill">Model AI yang digunakan</div>
+                <div class="panel__chips">
+                  <span class="chip"><strong>Video</strong> Veo 3.1</span>
+                  <span class="chip"><strong>Gambar</strong> Nano Banana Pro / 2</span>
+                </div>
+              </div>
+
+              <div class="panel__modes" role="list" aria-label="Mode cepat">
+                <button class="mode" type="button" aria-current="true">
+                  <span class="mode__dot" aria-hidden="true"></span>
+                  Iklan produk
+                </button>
+                <button class="mode" type="button">
+                  <span class="mode__dot" aria-hidden="true"></span>
+                  Draf poster
+                </button>
+                <button class="mode" type="button">
+                  <span class="mode__dot" aria-hidden="true"></span>
+                  Thumbnail marketplace
+                </button>
+              </div>
+
+              <div class="panel__preview" aria-label="Preview workspace">
+                <div class="preview__header">
+                  <span class="dot dot--r" aria-hidden="true"></span>
+                  <span class="dot dot--y" aria-hidden="true"></span>
+                  <span class="dot dot--g" aria-hidden="true"></span>
+                  <span class="preview__title">Preview workspace</span>
+                </div>
+                <div class="preview__grid" aria-hidden="true">
+                  <div class="thumb t1"></div>
+                  <div class="thumb t2"></div>
+                  <div class="thumb t3"></div>
+                  <div class="thumb t4"></div>
+                  <div class="thumb t5"></div>
+                  <div class="thumb t6"></div>
+                </div>
+                <div class="preview__footer">
+                  <span class="badge">Studio Gambar</span>
+                  <span class="badge badge--muted">0,25 kredit / gambar</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURE RAIL -->
+      <section class="rail" id="fitur">
+        <div class="container">
+          <div class="section-head">
+            <h2>Fokus untuk produksi harian, bukan demo.</h2>
+            <p>
+              Prompt, remix, dan sempurnakan visual tanpa meninggalkan satu ruang kerja.
+              Beralih dari generasi cepat ke alur kerja yang reusable.
+            </p>
+          </div>
+
+          <div class="rail__track" aria-label="Fitur utama">
+            <span class="rail__item">Text to Image</span>
+            <span class="rail__item">Image to Video</span>
+            <span class="rail__item">Workflow Canvas</span>
+            <span class="rail__item">Workflow AI Agent</span>
+            <span class="rail__item">CreativeStore</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCT TABS -->
+      <section class="product" id="produk">
+        <div class="container">
+          <div class="section-head section-head--split">
+            <div>
+              <p class="eyebrow">Permukaan produk</p>
+              <h2>Satu landing page, banyak fitur nyata di dalamnya.</h2>
+            </div>
+            <div>
+              <p>
+                Struktur halaman dibuat seperti referensi: blok editorial yang bersih,
+                jarak napas yang lega, dan area produk yang jelas.
+              </p>
+            </div>
+          </div>
+
+          <div class="tabs" data-tabs>
+            <div class="tabs__bar" role="tablist" aria-label="Produk Creative.com">
+              <button class="tab is-active" role="tab" aria-selected="true" data-tab="img">
+                Studio Gambar
+              </button>
+              <button class="tab" role="tab" aria-selected="false" data-tab="vid">
+                Studio Video
+              </button>
+              <button class="tab" role="tab" aria-selected="false" data-tab="flow">
+                Kanvas Alur Kerja
+              </button>
+              <button class="tab" role="tab" aria-selected="false" data-tab="store">
+                CreativeStore
+              </button>
+            </div>
+
+            <div class="tabs__panes">
+              <article class="pane is-active" role="tabpanel" data-pane="img">
+                <div class="pane__grid">
+                  <div class="pane__copy">
+                    <h3>Pembuatan gambar</h3>
+                    <p>
+                      Buat prompt, remix, dan kontrol gaya untuk produksi konten cepat.
+                      Cocok untuk iklan, poster, dan visual etalase.
+                    </p>
+                    <ul class="checklist">
+                      <li>Text to image & image to image</li>
+                      <li>Styling ramah referensi</li>
+                      <li>Output tajam + siap dipakai bisnis</li>
+                    </ul>
+                    <div class="pane__actions">
+                      <a class="btn btn--primary" href="#mulai">Buka tool</a>
+                      <a class="btn btn--ghost" href="#harga">Lihat paket</a>
+                    </div>
+                  </div>
+                  <div class="pane__card">
+                    <div class="card card--glow">
+                      <div class="card__title">Mode notes</div>
+                      <div class="card__list">
+                        <span class="tag">Iklan produk</span>
+                        <span class="tag">Draf poster</span>
+                        <span class="tag">Thumbnail marketplace</span>
+                        <span class="tag tag--muted">Best used for: Studio Gambar</span>
+                      </div>
+                      <div class="mini-preview" aria-hidden="true">
+                        <div class="mini mini--a"></div>
+                        <div class="mini mini--b"></div>
+                        <div class="mini mini--c"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="pane" role="tabpanel" data-pane="vid">
+                <div class="pane__grid">
+                  <div class="pane__copy">
+                    <h3>Pembuatan video</h3>
+                    <p>
+                      Buat klip dari teks atau gambar, lalu iterasi dengan prompt yang
+                      konsisten. Ideal untuk konten pendek dan iklan produk.
+                    </p>
+                    <ul class="checklist">
+                      <li>Text-to-video & image-to-video</li>
+                      <li>Kontrol durasi dan gaya</li>
+                      <li>Satu kredit economy lintas fitur</li>
+                    </ul>
+                    <div class="pane__actions">
+                      <a class="btn btn--primary" href="#mulai">Coba buat video</a>
+                      <a class="btn btn--ghost" href="#dukungan">Butuh bantuan?</a>
+                    </div>
+                  </div>
+                  <div class="pane__card">
+                    <div class="card card--glow">
+                      <div class="card__title">Preview</div>
+                      <p class="card__muted">
+                        Alur kerja video disatukan dengan workspace yang sama agar prompt,
+                        referensi, dan output tetap rapi.
+                      </p>
+                      <div class="wave" aria-hidden="true"></div>
+                      <div class="row row--between">
+                        <span class="badge">Studio Video</span>
+                        <span class="badge badge--muted">3 kredit / video</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="pane" role="tabpanel" data-pane="flow">
+                <div class="pane__grid">
+                  <div class="pane__copy">
+                    <h3>Workflow Canvas</h3>
+                    <p>
+                      Ubah pekerjaan kreatif yang berulang menjadi sistem yang dapat dipakai ulang.
+                      Semua akun bisa memakai canvas; VIP membuka node premium.
+                    </p>
+                    <ul class="checklist">
+                      <li>Canvas node-based untuk komposisi step</li>
+                      <li>VIP: Premium nodes & sharing workflow</li>
+                      <li>Workflow AI Agent untuk bantu bereskan flow</li>
+                    </ul>
+                    <div class="pane__actions">
+                      <a class="btn btn--primary" href="#harga">Lihat VIP</a>
+                      <a class="btn btn--ghost" href="#mulai">Masuk & mulai</a>
+                    </div>
+                  </div>
+                  <div class="pane__card">
+                    <div class="card card--glow">
+                      <div class="card__title">Canvas snapshot</div>
+                      <div class="nodes" aria-hidden="true">
+                        <div class="node n1">Prompt</div>
+                        <div class="node n2">Style</div>
+                        <div class="node n3">Generate</div>
+                        <div class="node n4">Upscale</div>
+                        <div class="node n5">Export</div>
+                        <div class="line l1"></div>
+                        <div class="line l2"></div>
+                        <div class="line l3"></div>
+                        <div class="line l4"></div>
+                      </div>
+                      <p class="card__muted">
+                        Susun langkah sekali, pakai berkali-kali untuk hasil konsisten.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="pane" role="tabpanel" data-pane="store">
+                <div class="pane__grid">
+                  <div class="pane__copy">
+                    <h3>CreativeStore (Toko template)</h3>
+                    <p>
+                      Jual workflow dan templat yang kamu buat. Penghasilan dibayar dalam kredit,
+                      dan kamu bisa pakai kredit itu untuk produksi konten selanjutnya.
+                    </p>
+                    <ul class="checklist">
+                      <li>Buy/sell templat workflow</li>
+                      <li>Pendapatan 100% dalam kredit</li>
+                      <li>Listing mudah + siap dipakai kreator lain</li>
+                    </ul>
+                    <div class="pane__actions">
+                      <a class="btn btn--primary" href="#mulai">Buat akun</a>
+                      <a class="btn btn--ghost" href="#dukungan">Tanya admin</a>
+                    </div>
+                  </div>
+                  <div class="pane__card">
+                    <div class="card card--glow">
+                      <div class="card__title">Template populer</div>
+                      <div class="template-list" aria-hidden="true">
+                        <div class="template">
+                          <div class="template__icon"></div>
+                          <div class="template__text">
+                            <strong>Marketplace Pack</strong>
+                            <span>20 langkah • 8 node</span>
+                          </div>
+                        </div>
+                        <div class="template">
+                          <div class="template__icon"></div>
+                          <div class="template__text">
+                            <strong>Product Ads</strong>
+                            <span>12 langkah • 5 node</span>
+                          </div>
+                        </div>
+                        <div class="template">
+                          <div class="template__icon"></div>
+                          <div class="template__text">
+                            <strong>Poster Sprint</strong>
+                            <span>9 langkah • 4 node</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="row row--between">
+                        <span class="badge">CreativeStore</span>
+                        <span class="badge badge--muted">Monetisasi workflow</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHO FOR -->
+      <section class="who">
+        <div class="container">
+          <div class="section-head">
+            <h2>Siapa ini untuk</h2>
+            <p>Dirancang untuk kreator, operator, dan penjual templat.</p>
+          </div>
+
+          <div class="grid3">
+            <div class="feature">
+              <h3>Untuk kreator</h3>
+              <p>Iklan, visual produk, dan aset kampanye yang cepat namun konsisten.</p>
+            </div>
+            <div class="feature">
+              <h3>Untuk operator</h3>
+              <p>Workflow reusable, rapi untuk tim, dan enak dipelihara.</p>
+            </div>
+            <div class="feature">
+              <h3>Untuk penjual</h3>
+              <p>Monetisasi templat, jual workflow, dan bangun toko di CreativeStore.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRICING -->
+      <section class="pricing" id="harga">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Pilih Paketmu</p>
+            <h2>Mulai dari credit hemat sampai VIP untuk produksi konten AI.</h2>
+            <p>
+              Beli credit sesuai kebutuhan, lalu upgrade ke VIP saat butuh workflow premium,
+              Gallery, dan AI Agent.
+            </p>
+          </div>
+
+          <div class="pricing__grid">
+            <article class="price">
+              <div class="price__top">
+                <div class="price__badge">Paling hemat</div>
+                <h3>TopUp Basic</h3>
+                <p class="muted">Video: Veo 3.1 • Gambar: Nano Banana 2</p>
+              </div>
+              <div class="price__mid">
+                <div class="price__big">700 <span>credits</span></div>
+                <div class="price__sub">Rp213/credit</div>
+                <div class="price__pay">Rp149.000 <span>sekali bayar</span></div>
+              </div>
+              <ul class="bullets">
+                <li>± 2.800 kali generate gambar</li>
+                <li>± 233 kali generate video</li>
+                <li>Credit tidak hangus</li>
+                <li>Bisa jual template di CreativeStore</li>
+              </ul>
+              <a class="btn btn--ghost btn--block" href="#mulai">Pilih Paket</a>
+            </article>
+
+            <article class="price price--highlight">
+              <div class="price__top">
+                <div class="price__badge">Populer</div>
+                <h3>TopUp Pro</h3>
+                <p class="muted">Video: Veo 3.1 • Gambar: Nano Banana 2</p>
+              </div>
+              <div class="price__mid">
+                <div class="price__big">1350 <span>credits</span></div>
+                <div class="price__sub">Rp167/credit</div>
+                <div class="price__pay">Rp225.000 <span>sekali bayar</span></div>
+              </div>
+              <ul class="bullets">
+                <li>± 5.400 kali generate gambar</li>
+                <li>± 450 kali generate video</li>
+                <li>Credit tidak hangus</li>
+                <li>Bisa jual template di CreativeStore</li>
+              </ul>
+              <a class="btn btn--primary btn--block" href="#mulai">Pilih Paket</a>
+            </article>
+
+            <article class="price">
+              <div class="price__top">
+                <div class="price__badge">Untuk creator</div>
+                <h3>TopUp Creator</h3>
+                <p class="muted">Video: Veo 3.1 • Gambar: Nano Banana 2</p>
+              </div>
+              <div class="price__mid">
+                <div class="price__big">3500 <span>credits</span></div>
+                <div class="price__sub">Rp128/credit</div>
+                <div class="price__pay">Rp449.000 <span>sekali bayar</span></div>
+              </div>
+              <ul class="bullets">
+                <li>± 14.000 kali generate gambar</li>
+                <li>± 1.166 kali generate video</li>
+                <li>Credit tidak hangus</li>
+                <li>Bisa jual template di CreativeStore</li>
+              </ul>
+              <a class="btn btn--ghost btn--block" href="#mulai">Pilih Paket</a>
+            </article>
+          </div>
+
+          <div class="vip">
+            <div class="vip__copy">
+              <h3>VIP</h3>
+              <p class="muted">Buka workflow premium untuk eksekusi yang lebih fleksibel dan lebih ngebut.</p>
+              <ul class="bullets bullets--compact">
+                <li>Buat lebih dari 3 workflow</li>
+                <li>Akses premium nodes (Extend, Pose, Voice, dll.)</li>
+                <li>Akses Gallery + Workflow AI Agent</li>
+                <li>Duplikat & bagikan workflow via email</li>
+              </ul>
+            </div>
+            <div class="vip__cta">
+              <div class="vip__price">
+                <span class="vip__big">Rp49.000</span>
+                <span class="vip__unit">/bulan</span>
+              </div>
+              <a class="btn btn--primary btn--block" href="#mulai">Aktifkan VIP</a>
+              <p class="tiny muted">Masuk gratis, lalu pilih paket yang paling pas buat kebutuhanmu.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GET STARTED -->
+      <section class="start" id="mulai">
+        <div class="container">
+          <div class="start__card">
+            <div class="start__copy">
+              <p class="eyebrow">Get started</p>
+              <h2>Mulai dengan satu login, lalu pindah antar tools tanpa ribet.</h2>
+              <p>
+                Instant akses ke studio gambar & video, kredit yang dipakai bersama, plus uji coba VIP
+                untuk akun baru.
+              </p>
+              <div class="start__bullets">
+                <span class="pill pill--soft">Akses instan</span>
+                <span class="pill pill--soft">VIP trial</span>
+                <span class="pill pill--soft">Kredit bersama</span>
+                <span class="pill pill--soft">Workflow sharing</span>
+              </div>
+            </div>
+            <form class="start__form" id="masuk">
+              <div class="form__title">Akses platform</div>
+              <button class="btn btn--google" type="button">
+                <span class="g" aria-hidden="true"></span>
+                Lanjutkan dengan Google
+              </button>
+              <div class="divider"><span>atau</span></div>
+              <label class="field">
+                <span>Email</span>
+                <input type="email" placeholder="nama@domain.com" autocomplete="email" />
+              </label>
+              <label class="field">
+                <span>Password</span>
+                <input type="password" placeholder="••••••••" autocomplete="current-password" />
+              </label>
+              <button class="btn btn--primary btn--block" type="button">Masuk / Daftar</button>
+              <p class="tiny muted">
+                Ini demo UI (static). Tombol tidak mengirim data.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUPPORT -->
+      <section class="support" id="dukungan">
+        <div class="container">
+          <div class="section-head">
+            <h2>Dukungan & onboarding</h2>
+            <p>Jalur bantuan manusia yang cepat — bukan form kontak yang buntu.</p>
+          </div>
+
+          <div class="pricing__grid pricing__grid--2">
+            <article class="support-card">
+              <div class="support-card__badge">FREE</div>
+              <h3>Komunitas WhatsApp</h3>
+              <p class="muted">
+                Gabung komunitas kreator untuk tips, ide, dan update.
+              </p>
+              <a class="btn btn--ghost btn--block" href="#" aria-disabled="true">Contact now</a>
+              <p class="tiny muted">Ganti link sesuai kebutuhanmu.</p>
+            </article>
+
+            <article class="support-card support-card--highlight">
+              <div class="support-card__badge">PRIORITY</div>
+              <h3>CS Admin Support</h3>
+              <p class="muted">
+                Bantuan untuk pembayaran, akun, dan blocker produksi.
+              </p>
+              <a class="btn btn--primary btn--block" href="#" aria-disabled="true">Contact admin</a>
+              <p class="tiny muted">Ganti link sesuai kebutuhanmu.</p>
+            </article>
+          </div>
+
+          <div class="final-cta">
+            <div>
+              <h3>Cara paling praktis untuk menjadikan AI generasi sebagai sistem kerja.</h3>
+              <p class="muted">
+                Tools + credit + workflow + monetisasi template, semuanya di satu tempat.
+              </p>
+            </div>
+            <div class="final-cta__actions">
+              <a class="btn btn--ghost" href="#dukungan">Bicara ke support</a>
+              <a class="btn btn--primary" href="#mulai">Buat akun</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <div class="brand__text">Creative<span>.com</span></div>
+          <div class="muted">
+            Image, video, workflow, dan creator-store tools disusun jadi satu sistem yang nyaman dipakai harian.
+          </div>
+        </div>
+        <div class="footer__links">
+          <a href="#fitur">Fitur</a>
+          <a href="#produk">Produk</a>
+          <a href="#harga">Harga</a>
+          <a href="#dukungan">Dukungan</a>
+        </div>
+        <div class="footer__meta muted">© <span id="year"></span> Creative.com</div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
